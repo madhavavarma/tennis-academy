@@ -1,0 +1,144 @@
+{
+  "hero": {
+    "title": "JC Tennis Academy",
+    "subtitle": "Professional coaching for juniors and adults in clay courts",
+    "image": "/images/hero.png"
+  },
+
+  "about": {
+    "description": "Our academy focuses on modern tennis training helping players improve technique, fitness and match confidence."
+  },
+
+  "coaches": [
+    {
+      "name": "Head Coach",
+      "experience": "Kumar - 15+ years experience",
+      "image": "/images/coach1.jpg"
+    },
+    {
+      "name": "Junior Coach",
+      "experience": "Karthik - Junior player development",
+      "image": "/images/coach3.jpg"
+    }
+  ],
+
+"programs": [
+    {
+      "title": "Beginner Program",
+      "description": "Perfect for players starting tennis",
+      "points": [
+        "Basic forehand and backhand technique",
+        "Grip and stance fundamentals",
+        "Footwork and court movement",
+        "Basic rules and scoring",
+        "Fun drills to build confidence"
+      ]
+    },
+    {
+      "title": "Intermediate Program",
+      "description": "Improve consistency and match play",
+      "points": [
+        "Topspin and rally control",
+        "Serve and return practice",
+        "Footwork drills and agility",
+        "Match strategy basics",
+        "Practice matches"
+      ]
+    },
+    {
+      "title": "Advanced Competitive",
+      "description": "Tournament level training",
+      "points": [
+        "Advanced stroke techniques",
+        "Serve power and placement",
+        "Match strategy and tactics",
+        "Fitness and endurance training",
+        "Tournament preparation"
+      ]
+    }
+  ],
+
+  "schedule": [
+    { "program": "Morning", "time": "5:00 AM - 8:00 AM" },
+    { "program": "Evening", "time": "3:00 PM - 7:00 PM" }
+  ],
+
+  "facilities": [
+    {
+      "title": "Professional Clay Courts",
+      "description": "Well maintained courts designed for professional level training.",
+      "image": "/images/clay-court.jpg"
+    },
+    {
+      "title": "Flood Lights",
+      "description": "Evening training with high quality lighting.",
+      "image": "/images/flood-lights.jpg"
+    },
+    {
+      "title": "Running Track",
+      "description": "Fitness and endurance training for players.",
+      "image": "/images/running-track.jpg"
+    }
+  ],
+
+  "gallery": [
+    {
+      "image": "/images/g1.jpg",
+      "caption": "Junior training session"
+    },
+    {
+      "image": "/images/g2.jpg",
+      "caption": "Clay court match practice"
+    },
+    {
+      "image": "/images/g3.jpg",
+      "caption": "Footwork drills"
+    },
+    {
+      "image": "/images/g4.jpg",
+      "caption": "Coach guiding students"
+    },
+    {
+      "image": "/images/g5.jpg",
+      "caption": "Serve practice"
+    }
+  ],
+
+"testimonials": [
+    {
+      "name": "Rohit Sharma",
+      "role": "Parent",
+      "message": "Excellent coaching and discipline. My son improved his tennis skills and confidence within a few months."
+    },
+    {
+      "name": "Ananya Reddy",
+      "role": "Junior Player",
+      "message": "The coaches are very supportive and the clay courts make training really enjoyable."
+    },
+    {
+      "name": "Karthik Varma",
+      "role": "Club Player",
+      "message": "Great environment for improving match play and fitness. Highly recommended academy."
+    },
+    {
+      "name": "Priya Nair",
+      "role": "Parent",
+      "message": "Structured training and professional coaches. Very happy with the progress."
+    }
+  ],
+
+  "fees": [
+    { "program": "Beginner", "price": "₹2500 / month" },
+    { "program": "Intermediate", "price": "₹3000 / month" },
+    { "program": "Advanced", "price": "₹4000 / month" }
+  ],
+
+  "location": {
+    "address": "Saint Luke College, Yendada, Vishakapatnam, India"
+  },
+
+  "contact": {
+    "phone": "+91 9966578731",
+    "email": "jctennisacademy@gmail.com"
+  }
+}
